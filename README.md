@@ -11,6 +11,8 @@ Notice the main PCB is standard 1.6mm thick but the face plate is 1.2 mm thick.
 ### Change in this fork
 `files/jlcpcb/C-Portify_R1_0.3mm-vias.zip` is the main PCB with its 16 vias drilled at 0.3 mm instead of 0.2 mm, so that JLCPCB has no reason to add its small-via charge. Only the via size in `PCB1-RoundHoles-Plated.TXT` is different. The original files are unchanged, and the face plate needs no change. This version has not been built or tested yet.
 
+`files/jlcpcb/bom.csv` and `files/jlcpcb/cpl.csv` are the parts and placement lists for assembly at JLCPCB, checked in its placement preview. The face plate is still soldered on by hand.
+
 ## Assembly
 Solder the connector J1 and resistors R1 & R2 into place. Add good amount of solder to the face plate top solder pad. Support the face plate agains something vertical. Solder the face plate top solder pad to the connector on the main PCB. Check alignment and fix if needed. Solder the face plate side pads to the main PCB. Notice you can also leave out the face plate if you don't need it like on some PCB without any enclosure. 
 <p float="left">
