@@ -8,6 +8,9 @@ Order from PCBway or download the gerber files and order from your preferred PCB
 Links to PCBway: <a href="https://www.pcbway.com/project/shareproject/C_Portify_USB_B_to_USB_C_conversion_kit_7428d869.html">main PCB</a> & <a href="https://www.pcbway.com/project/shareproject/Front_panel_for_C_Portify_d39ce92c.html">face plate PCB</a>.<br/>
 Notice the main PCB is standard 1.6mm thick but the face plate is 1.2 mm thick. 
 
+### Change in this fork
+`files/jlcpcb/C-Portify_R1_0.3mm-vias.zip` is the main PCB with its 16 vias drilled at 0.3 mm instead of 0.2 mm, so that JLCPCB has no reason to add its small-via charge. Only the via size in `PCB1-RoundHoles-Plated.TXT` is different. The original files are unchanged, and the face plate needs no change. This version has not been built or tested yet.
+
 ## Assembly
 Solder the connector J1 and resistors R1 & R2 into place. Add good amount of solder to the face plate top solder pad. Support the face plate agains something vertical. Solder the face plate top solder pad to the connector on the main PCB. Check alignment and fix if needed. Solder the face plate side pads to the main PCB. Notice you can also leave out the face plate if you don't need it like on some PCB without any enclosure. 
 <p float="left">
